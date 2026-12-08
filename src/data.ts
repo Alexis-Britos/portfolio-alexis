@@ -15,5 +15,21 @@ export const technologies = [
 ];
 export type Project = { id:string; name:string; description:string; details:string; technologies:string[]; image?:string; demo?:string; repository?:string };
 export const projects: Project[] = [
-  // Agregá tus proyectos aquí. Consultá el README para ver un ejemplo.
+  {
+    id: 'anti-social',
+    name: 'Anti-Social MeAnotoUnAmigo',
+    description: 'Red social full stack para compartir publicaciones, imágenes e interactuar con otros usuarios.',
+    details: 'Proyecto desarrollado en equipo y posteriormente refactorizado. Incluye autenticación, gestión de sesiones con Redis, publicaciones, comentarios, perfiles de usuario, modo claro y oscuro, pruebas automatizadas y despliegue local mediante Docker.',
+    technologies: [
+      'React',
+      'TypeScript',
+      'Bootstrap',
+      'Node.js',
+      'Express',
+      'MongoDB',
+      'Redis',
+      'Docker'
+    ],
+    repository: 'https://github.com/Alexis-Britos/anti-social-meanotounamigo'
+  }
 ];
